@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from .asignatura import Asignatura
+from .asignatura_temporal import Asignatura
 
 
 @dataclass(eq=False)

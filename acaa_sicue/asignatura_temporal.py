@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 from .tipo_asignatura import TipoAsignatura
-from .guia_docente import GuiaDocente
+from .guia_docente_temporal import GuiaDocente
 
 
 @dataclass(frozen=True)
