@@ -3,7 +3,7 @@ from .tipo_asignatura import TipoAsignatura
 from .guia_docente import GuiaDocente
 
 
-@dataclass(eq=False)
+@dataclass(frozen=True)
 class Asignatura:
     codigo: str
     universidad: str
