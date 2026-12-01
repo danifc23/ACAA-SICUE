@@ -18,11 +18,3 @@ class Asignatura:
     temario: tuple[str, ...]
     guia_docente: GuiaDocente
 
-    def __eq__(self, otra):
-        if not isinstance(otra, Asignatura):
-            return NotImplemented
-
-        return (
-            self.codigo == otra.codigo
-            and self.universidad == otra.universidad
-        )
