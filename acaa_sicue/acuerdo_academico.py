@@ -3,14 +3,6 @@ from .tipo_asignatura import TipoAsignatura
 
 
 @dataclass(frozen=True)
-class GuiaDocente:
-    codigo_asignatura: str
-    universidad: str
-    curso_academico: str
-    contenido: bytes
-
-
-@dataclass(frozen=True)
 class Asignatura:
     codigo: str
     universidad: str
@@ -23,7 +15,6 @@ class Asignatura:
     competencias: tuple[str, ...]
     resultados_aprendizaje: tuple[str, ...]
     temario: tuple[str, ...]
-    guia_docente: GuiaDocente
 
 
 @dataclass(eq=False)
