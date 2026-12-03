@@ -9,11 +9,8 @@ class Asignatura:
     nombre: str
     ects: float
     tipo: TipoAsignatura
-    curso: int
     semestre: int
-    requisitos: tuple[str, ...]
     competencias: tuple[str, ...]
-    resultados_aprendizaje: tuple[str, ...]
     temario: tuple[str, ...]
 
 
