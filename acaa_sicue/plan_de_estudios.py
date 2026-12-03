@@ -5,7 +5,6 @@ from .tipo_asignatura import TipoAsignatura
 @dataclass(frozen=True)
 class Asignatura:
     codigo: str
-    universidad: str
     nombre: str
     ects: float
     tipo: TipoAsignatura
@@ -15,11 +14,7 @@ class Asignatura:
 
 
 @dataclass(eq=False)
-class AcuerdoAcademico:
-    estudiante: str
-    facultad_origen: str
-    facultad_destino: str
-    plan_academico_origen: str
-    asignaturas_origen: tuple[Asignatura, ...]
-    asignaturas_destino: tuple[Asignatura, ...]
-    correspondencias: tuple[tuple[str, str], ...]
+class PlanDeEstudios:
+    universidad: str
+    titulacion: str
+    asignaturas: tuple[Asignatura, ...]
