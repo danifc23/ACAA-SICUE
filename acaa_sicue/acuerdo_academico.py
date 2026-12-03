@@ -20,4 +20,6 @@ class AcuerdoAcademico:
     facultad_origen: str
     facultad_destino: str
     plan_academico_origen: str
+    asignaturas_origen: tuple[Asignatura, ...]
+    asignaturas_destino: tuple[Asignatura, ...]
     correspondencias: tuple[tuple[Asignatura, Asignatura], ...]
