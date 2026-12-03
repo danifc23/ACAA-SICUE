@@ -22,4 +22,4 @@ class AcuerdoAcademico:
     plan_academico_origen: str
     asignaturas_origen: tuple[Asignatura, ...]
     asignaturas_destino: tuple[Asignatura, ...]
-    correspondencias: tuple[tuple[Asignatura, Asignatura], ...]
+    correspondencias: tuple[tuple[str, str], ...]
